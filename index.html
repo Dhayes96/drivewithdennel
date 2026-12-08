@@ -106,6 +106,8 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .role{margin:0;font-weight:600}.role span{color:var(--muted);font-weight:500}
 .lead{margin:14px 0 24px;color:var(--muted);max-width:32em}
 .direct{margin:14px 0 0;font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 16px}
+.appt{margin:14px 0 0;font-size:15px;font-weight:600;color:var(--accent)}
+@media (max-width:520px){.appt{text-align:center}}
 .direct a{text-decoration:none;white-space:nowrap}.direct a:hover{text-decoration:underline}
 .direct .save{color:var(--accent);font-weight:600}
 @media (max-width:520px){.direct{justify-content:center}}
@@ -115,12 +117,13 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   <img class="avatar" src="photo.jpg" alt="Dennel Hayes" width="112" height="112">
   <h1 id="hi">Hi, I’m Dennel.</h1>
   <p class="role">Dennel Hayes <span>· Sales Consultant at Mazda San Francisco</span></p>
-  <p class="lead">Glad you’re here. I can help you compare trims, talk through lease or buy, check what’s available, and set up a test drive.</p>
+  <p class="lead">I help people across the Bay find a Mazda that fits their life. Let’s talk trims, lease or buy options and get you behind the wheel.</p>
   <div class="btns">
     <a class="btn primary" href="mailto:dhayes@royalauto.com?subject=Hi%20Dennel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email Dennel</a>
     <a class="btn" href="tel:+14152411729"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a11 11 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>Call</a>
     <a class="btn" href="sms:+14152411729"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5c0 4.1-3.6 7.5-8 7.5-1.2 0-2.3-.2-3.3-.6L4 20l1.3-3.6A7.2 7.2 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"/></svg>Text me</a>
   </div>
+  <p class="appt">My days can get busy, so a quick heads-up helps me set aside time just for you.</p>
   <p class="direct"><a href="tel:+14152411729">(415) 241-1729</a><a href="mailto:dhayes@royalauto.com">dhayes@royalauto.com</a><a class="save" href="dennel-hayes.vcf">Save my contact</a></p>
 </section>
 
@@ -143,7 +146,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   <h2 id="paths-h">What are you looking for?</h2>
   <div class="pgrid">
     <div class="path new">
-      <div><h3>New Mazda</h3><p>See what’s at Mazda San Francisco today. Send me the stock number and I’ll make sure it’s still here.</p></div>
+      <div><h3>New Mazda</h3><p>See what’s at Mazda San Francisco today. Found one? Send it my way and I’ll have it ready when you come in.</p></div>
       <a class="btn" href="https://www.mazdasanfrancisco.com/new-inventory/index.htm" target="_blank" rel="noopener">Browse new inventory <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="path used">
@@ -160,6 +163,11 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .place{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
 .place address{font-style:normal;font-size:20px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
 .place address span{display:block;font-weight:500;color:var(--muted);font-size:17px;margin-top:2px}
+.hours{margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.hours b{display:block;font-size:15px;margin-bottom:8px}
+.hours dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0;font-size:15px}
+.hours dt{color:var(--muted)}.hours dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pnote{margin:10px 0 0;font-size:15px;color:var(--muted)}
 .place ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
 .place li a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:28px;text-decoration:none;font-weight:600}
 .place li a::after{content:"→";color:var(--muted);font-weight:500}
@@ -168,16 +176,20 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 <section class="wrap band reach" aria-labelledby="reach-h">
   <div class="rgrid">
     <div>
-      <h2 id="reach-h">Questions or a test drive?</h2>
-      <p class="sub">Send me the model, trim or stock number you’re looking at. I’ll check that it’s here and have it ready when you come in.</p>
+      <h2 id="reach-h">Let’s set up your visit.</h2>
+      <p class="sub">I’m happy to work around your schedule. My days can get busy, so reaching out ahead of time helps me make sure I have plenty of time for you. Send me the car you’re interested in and a few times that work, and I’ll get back to you to set something up.</p>
       <div class="btns">
-        <a class="btn primary" href="mailto:dhayes@royalauto.com?subject=Question%20for%20Dennel">Email Dennel</a>
+        <a class="btn primary" href="mailto:dhayes@royalauto.com?subject=Scheduling%20a%20visit&amp;body=Hi%20Dennel%2C%0A%0ACar%20I%E2%80%99m%20interested%20in%3A%20%0ADays%20and%20times%20that%20work%20for%20me%3A%20%0ABest%20way%20to%20reach%20me%3A%20%0A%0AThanks!">Schedule a visit</a>
         <a class="btn" href="sms:+14152411729">Text me</a>
         <a class="btn" href="tel:+14152411729">Call</a>
       </div>
     </div>
     <div class="place">
       <address>Mazda San Francisco<span>280 South Van Ness Ave.<br>San Francisco, CA 94103</span></address>
+      <div class="hours"><b>When I’m in</b>
+        <dl><dt>Mon, Tue, Fri</dt><dd>9 am – 7 pm</dd><dt>Saturday</dt><dd>9 am – 6 pm</dd><dt>Sunday</dt><dd>11 am – 5 pm</dd><dt>Wed, Thu</dt><dd>Off</dd></dl>
+      </div>
+      <p class="pnote">We’re right in the city, so a little planning ahead makes your visit smoother.</p>
       <ul>
         <li><a href="dennel-hayes.vcf">Save my contact</a></li>
         <li><a href="https://maps.apple.com/?q=Mazda%20San%20Francisco&amp;address=280%20South%20Van%20Ness%20Ave%2C%20San%20Francisco%2C%20CA%2094103" target="_blank" rel="noopener">Open in Maps</a></li>
